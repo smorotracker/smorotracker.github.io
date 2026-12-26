@@ -3,147 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Smoro support: automatic work hours for tradies</title>
-  <meta name="description" content="Help for Smoro, the iPhone app that records your work hours by itself. Common questions, fixing a day, and how to contact us.">
-  <meta name="theme-color" content="#0c1929">
+  <title>Smoro: You do the job. Smoro does the hours.</title>
+  <meta name="description" content="An iPhone app for people who move between job sites. Your start and finish times are there without clocking on.">
+  <link rel="canonical" href="https://smoro.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Smoro">
+  <meta property="og:title" content="Smoro: You do the job. Smoro does the hours.">
+  <meta property="og:description" content="An iPhone app for people who move between job sites. Your start and finish times are there without clocking on.">
+  <meta property="og:url" content="https://smoro.app/">
+  <meta property="og:image" content="https://smoro.app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="You do the job. Smoro does the hours. Two phones show the Workday screen in dark and light.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a1524">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">Smoro</a>
-      <nav class="nav" aria-label="Pages">
-        <a href="./" aria-current="page">Support</a>
-        <a href="privacy/">Privacy</a>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to the page</a>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="40" height="33">Smoro</a>
+    <nav aria-label="Pages">
+      <a class="how" href="#how">How it works</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
   </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <img class="mark" src="mark.svg" alt="" width="76" height="63">
-      <h1>Your work hours,<br><em>worked out for you.</em></h1>
-      <p>Smoro is an iPhone app for tradies. It notices when you get to work and when you leave, so your start and finish times are there without clocking on.</p>
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <h1>You do the job. Smoro does the hours.</h1>
+        <p class="lead">An iPhone app for people who move between job sites. It notices when you arrive at work and when you leave, so your start and finish times are there without clocking on.</p>
+        <p class="soon">Coming soon to the App Store</p>
+        <p class="small">Free. No account needed.</p>
+      </div>
+      <div class="phone"><img src="img/workday-dark.webp" width="640" height="1385" alt="Smoro’s Workday screen: on site at the 3rd job, 8 hours 53 minutes so far, with the day’s route on a map." fetchpriority="high"></div>
     </section>
 
-    <ul class="points">
-      <li><b>No clocking on</b><span>Your phone's location tells Smoro when you arrive and leave. You can still clock on by hand.</span></li>
-      <li><b>Built for you</b><span>Not your boss. There's no account and no dashboard for anyone else.</span></li>
-      <li><b>Stays on your phone</b><span>Your days, places and pay stay on your iPhone. We never see them.</span></li>
-    </ul>
-
-    <section class="card contact" aria-labelledby="contact">
-      <h2 id="contact">Need a hand?</h2>
-      <p>Email us and a real person will get back to you.</p>
-      <a class="btn" href="mailto:smorosupport@gmail.com?subject=Smoro%20help">Email Smoro support</a>
-      <span class="addr">smorosupport@gmail.com</span>
+    <section class="band" id="how">
+      <div class="wrap day">
+        <div>
+          <h2>A day with Smoro</h2>
+          <ol class="route">
+            <li>
+              <span class="time">6:07 am</span>
+              <h3>You get to the depot</h3>
+              <p>Your day starts without clocking on.</p>
+            </li>
+            <li>
+              <span class="time">6:25 am</span>
+              <h3>Off to the first job</h3>
+              <p>Your route goes on a map of your day.</p>
+            </li>
+            <li>
+              <span class="time">10:05 am</span>
+              <h3>Parts from the supplier</h3>
+              <p>Every job, supplier and depot stop goes in one list.</p>
+            </li>
+            <li>
+              <span class="time">1:41 pm</span>
+              <h3>Lunch</h3>
+              <p>Unpaid breaks are taken off for you.</p>
+            </li>
+            <li>
+              <span class="time">3:45 pm</span>
+              <h3>You head home</h3>
+              <p>Your finish is worked out too. Fix any time by hand and Smoro keeps your change.</p>
+            </li>
+            <li>
+              <span class="time">Weekly</span>
+              <h3>Send your timesheet</h3>
+              <p>Check your week, then share it as a message or email.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="phone"><img src="img/map-depot-light.webp" width="640" height="1385" alt="The map of a day, with the route in blue and the depot stop: 5:54 am to 6:24 am, 30 minutes." loading="lazy"></div>
+      </div>
     </section>
 
-    <h2 class="section">Common questions</h2>
-
-    <details>
-      <summary>Why does Smoro need "Always" location?</summary>
+    <section class="wrap week">
       <div>
-        <p>Smoro works out your start and finish from where your phone is. To notice when you leave a site while the app is closed, iOS needs location set to <span class="path">Always</span>.</p>
-        <p>Your location is kept on your phone. It is not sent to us.</p>
+        <h2>Your week on one screen</h2>
+        <p>See your hours for each day, week and month, with a pay estimate from your own rates and overtime.</p>
+        <p>When it looks right, send your timesheet in a few taps, or export your hours for a spreadsheet.</p>
+        <p class="small">The app pictures show made-up days.</p>
       </div>
-    </details>
+      <div class="phone"><img src="img/history-light.webp" width="640" height="1385" alt="The History screen: 41 hours 33 minutes this week, with a bar for each day." loading="lazy"></div>
+      <div class="phone"><img src="img/timesheet-light.webp" width="640" height="1385" alt="The Review timesheet screen: start, finish and hours for each day, and a Send timesheet button." loading="lazy"></div>
+    </section>
 
-    <details>
-      <summary>My start or finish time looks wrong</summary>
+    <section class="wrap pair">
       <div>
-        <p>Check these in your iPhone's <span class="path">Settings › Privacy &amp; Security</span>:</p>
-        <ol>
-          <li><span class="path">Location Services › Smoro</span> is set to <span class="path">Always</span>.</li>
-          <li><span class="path">Precise Location</span> is on.</li>
-          <li><span class="path">Motion &amp; Fitness</span> is on for Smoro.</li>
-        </ol>
-        <p>Try not to swipe Smoro closed. iOS can stop tracking for an app that's been swiped away.</p>
-        <p>Then fix the day by hand. See "How do I fix a day?" below.</p>
+        <h2>Built for you, not your boss.</h2>
+        <p>There is no employer login. Your days, places and pay are kept on your iPhone, unless you share or back them up. No ads and no ad tracking.</p>
+        <p><a href="privacy/">Read the privacy policy</a></p>
       </div>
-    </details>
-
-    <details>
-      <summary>How do I fix a day?</summary>
       <div>
-        <ol>
-          <li>Open <span class="path">History</span> and tap the day on the chart.</li>
-          <li>Tap <span class="path">Fix times</span>.</li>
-          <li>Change the start or finish, add a break, or add a stop.</li>
-        </ol>
-        <p>Your fixes are kept. Smoro never writes over a day you've fixed or closed.</p>
+        <h2>Rather do it yourself?</h2>
+        <p>Manual mode lets you clock on and off with one slide. It doesn’t need your location.</p>
       </div>
-    </details>
+    </section>
 
-    <details>
-      <summary>Smoro counted my home as work</summary>
-      <div>
-        <p>Open <span class="path">Locations</span> and save your home as a Home place. Home places never count as work. You can save up to 3, like a partner's place.</p>
+    <section class="wrap know">
+      <h2>Good to know</h2>
+      <p>Automatic hours need location set to Always, with Precise on. Smoro uses location in the background. Continued use of GPS running in the background can dramatically decrease battery life. Smoro rests GPS while you’re on site to use less.</p>
+      <p>GPS can miss a stop, so check your times before you send them. Pay figures are estimates.</p>
+    </section>
+
+    <section class="band" id="contact">
+      <div class="wrap help">
+        <div>
+          <h2>Need a hand?</h2>
+          <p>Read the <a href="support/">common questions</a>, or email us and a real person will get back to you.</p>
+        </div>
+        <div>
+          <a class="btn" href="support/">Smoro support</a>
+          <a class="mail" href="mailto:smorosupport@gmail.com?subject=Smoro%20help">smorosupport@gmail.com</a>
+        </div>
       </div>
-    </details>
-
-    <details>
-      <summary>I'm off work. How do I stop it tracking?</summary>
-      <div>
-        <p>For one day, tap <span class="path">Day off</span> on that day.</p>
-        <p>For a holiday, tap your profile picture, then <span class="path">Tracking › Holiday dates</span>. Pick your first and last day off. Smoro starts again by itself when you're back.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>Does Smoro drain my battery?</summary>
-      <div>
-        <p>Smoro uses the motion sensor to help tell when you're driving, and rests GPS when it isn't needed. Most of the day it sits quietly. If you notice big battery use, email us with your iPhone model.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>New phone? Back up and restore</summary>
-      <div>
-        <p>Tap your profile picture, then go to <span class="path">Backup &amp; export</span>.</p>
-        <ul>
-          <li><span class="path">Daily iCloud backup</span> keeps a copy in your own iCloud Drive. It's off until you turn it on.</li>
-          <li><span class="path">Send a backup file</span> makes a file you can save to Files.</li>
-          <li>On the new phone, use <span class="path">Restore a backup file</span>, or restore from iCloud on the welcome screen.</li>
-        </ul>
-        <p>Check the backup worked before you delete Smoro from the old phone.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>What does Smoro cost?</summary>
-      <div>
-        <p>Smoro is free. There's nothing to buy in the app and no ads. You can save up to 5 places. Home and the job sites Smoro finds by itself don't count.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>How do I delete my data?</summary>
-      <div>
-        <p>Tap your profile picture, then <span class="path">Privacy &amp; security › Delete all data</span>. This wipes everything Smoro keeps on your phone. iCloud backups and files you saved stay until you delete them.</p>
-        <p>Backups you made yourself (iCloud or files you sent) stay where they are. Delete those separately. Turn off Daily iCloud backup first.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>Are the pay figures exact?</summary>
-      <div>
-        <p>No. Pay figures are estimates. Always check your hours before you send them to anyone.</p>
-      </div>
-    </details>
-
-    <section class="card" aria-labelledby="email-tips">
-      <h2 id="email-tips">When you email us</h2>
-      <p>Tell us your iPhone model, your iOS version and what went wrong. If you send a screenshot, cover up addresses and pay. Never send a password.</p>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
       <span>© 2026 Smoro · Made in Queensland, Australia</span>
-      <span><a href="privacy/">Privacy policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a> · <a href="mailto:smorosupport@gmail.com">Contact</a></span>
+      <span class="links"><a href="support/">Support</a> <a href="privacy/">Privacy policy</a> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a> <a href="mailto:smorosupport@gmail.com">smorosupport@gmail.com</a></span>
     </div>
   </footer>
 </body>
